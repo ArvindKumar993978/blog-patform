@@ -1,0 +1,70 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f7f7fb;
+  color: #222;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background: #1f3864;
+  color: white;
+}
+.navbar .brand { color: white; font-weight: 700; text-decoration: none; font-size: 18px; }
+.nav-links { display: flex; gap: 16px; align-items: center; }
+.nav-links a { color: white; text-decoration: none; }
+.nav-links button {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.page { max-width: 800px; margin: 30px auto; padding: 0 20px; }
+.page.narrow { max-width: 480px; }
+
+.post-card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.post-card a { color: #1f3864; text-decoration: none; }
+.meta { color: #777; font-size: 13px; }
+
+.form { display: flex; flex-direction: column; gap: 10px; }
+.form input, .form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+.form button, .comment-form button, .search-form button {
+  background: #1f3864;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.search-form { display: flex; gap: 8px; margin-bottom: 20px; }
+.search-form input { flex: 1; padding: 8px; border-radius: 6px; border: 1px solid #ccc; }
+
+.post-actions { display: flex; gap: 12px; margin: 10px 0; }
+.post-actions a { color: #1f3864; }
+.post-actions button { background: #b3261e; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; }
+
+.comments { margin-top: 30px; border-top: 1px solid #ddd; padding-top: 16px; }
+.comment { background: white; padding: 10px 14px; border-radius: 6px; margin-bottom: 8px; }
+.comment-form { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.comment-form textarea { padding: 8px; border-radius: 6px; border: 1px solid #ccc; }
+
+.error { color: #b3261e; font-size: 13px; }
